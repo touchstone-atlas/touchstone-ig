@@ -1355,7 +1355,7 @@
     "kicker": "Student and teacher",
     "title": "At the Academy",
     "paras": [
-     "Aristotle came to Plato’s Academy in Athens at about seventeen and stayed until Plato died in 347 BCE."
+     "Aristotle came to Plato’s Academy in Athens at about seventeen and stayed until Plato died, in 348 or 347 BCE."
     ]
    },
    {
@@ -2223,5 +2223,1454 @@
    }
   ],
   "caption": "Daenerys Targaryen starts Game of Thrones as a Revolutionary of the World and ends it as an Authoritarian Revolutionary. All three of her titles on Touchstone Atlas change.\n\nWhere would you stand next to her? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #gameofthrones #daenerystargaryen #power #politics"
+ },
+ {
+  "id": "ring-of-gyges-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Idea",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Idea · Plato",
+    "title": "The Ring of Gyges",
+    "text": "A thought experiment from Book II of Plato’s Republic: would you stay just if no one could ever see you?"
+   },
+   {
+    "type": "text",
+    "kicker": "The story",
+    "title": "A shepherd’s ring",
+    "paras": [
+     "Gyges, a shepherd serving the king of Lydia, goes down into an opening in the earth made by an earthquake. There he takes a gold ring from a dead body.",
+     "Turning the ring on his finger makes him invisible. He uses it to seduce the queen, kill the king and take the kingdom."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The challenge",
+    "title": "Glaucon’s bet",
+    "paras": [
+     "Glaucon argues that people are just only because they cannot get away with injustice. Give a ring to a just man and to an unjust one, and they would act alike:",
+     "“…no man can be imagined to be of such an iron nature that he would stand fast in justice.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The answer",
+    "title": "Justice for its own sake",
+    "paras": [
+     "Glaucon asks Socrates to show that justice is worth choosing for its own sake, whatever rewards or penalties it brings.",
+     "Socrates spends the rest of the Republic trying to answer him."
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you stay just with the ring?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "no man can be imagined to be of such an iron nature that he would stand fast in justice.",
+    "text": "texts/plato-republic.txt"
+   },
+   {
+    "quote": "Gyges was a shepherd in the service of the king of Lydia",
+    "text": "texts/plato-republic.txt"
+   }
+  ],
+  "caption": "Plato’s Ring of Gyges: if you could turn invisible and never be caught, would you still be just?\n\nWould you? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #plato #ringofgyges #justice #republic"
+ },
+ {
+  "id": "stoic-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Worldview",
+  "word": "Stoic",
+  "pos": "noun",
+  "definition": "Someone who holds that only the physical world exists, yet meaning and value are real and found, not invented, and the good life is lived for the whole community.",
+  "called": "Stoicism: only bodies exist, the cosmos is ordered by reason, which is also its god, and every person is a citizen of one world-city.",
+  "caption": "Stoic: someone who holds that only the physical world exists, yet meaning and value are real and found, not invented, and the good life is lived for the whole community.\n\nAre you one? Take the Worldview test at touchstoneatlas.com, link in bio.\n\n#philosophy #stoicism #stoic #worldview"
+ },
+ {
+  "id": "machiavelli-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Ethics",
+  "quote": "It may be answered that one should wish to be both, but, because it is difficult to unite them in one person, it is much safer to be feared than loved, when, of the two, either must be dispensed with.",
+  "author": "Niccolò Machiavelli",
+  "source": "The Prince, chapter XVII",
+  "check": {
+   "text": "texts/the-prince.txt"
+  },
+  "caption": "“It may be answered that one should wish to be both, but, because it is difficult to unite them in one person, it is much safer to be feared than loved, when, of the two, either must be dispensed with.” Niccolò Machiavelli, The Prince, chapter XVII.\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #machiavelli #theprince #power #quotes"
+ },
+ {
+  "id": "nietzsche-books-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Books",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "One line per book",
+    "title": "Nietzsche in four books",
+    "text": "Friedrich Nietzsche, in his own words."
+   },
+   {
+    "type": "text",
+    "kicker": "1882",
+    "title": "The Gay Science",
+    "paras": [
+     "“God is dead! God remains dead! And we have killed him!”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "1883–85",
+    "title": "Thus Spoke Zarathustra",
+    "paras": [
+     "“Man is a rope stretched between the animal and the Superman—a rope over an abyss.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "1886",
+    "title": "Beyond Good and Evil",
+    "paras": [
+     "“There is no such thing as moral phenomena, but only a moral interpretation of phenomena.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "1889",
+    "title": "Twilight of the Idols",
+    "paras": [
+     "“That which does not kill me, makes me stronger.”"
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Nietzsche is a…",
+    "items": [
+     [
+      "Egoist Creator",
+      "Worldview"
+     ],
+     [
+      "Magnanimous",
+      "Ethics"
+     ],
+     [
+      "Affirmer of Mortality",
+      "Meaning"
+     ],
+     [
+      "Incompatibilist Causalist of the Stream",
+      "Free Will"
+     ],
+     [
+      "Engaged Subjectivist of the New",
+      "Aesthetics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Nietzsche?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "God is dead! God remains dead! And we have killed him!",
+    "text": "texts/gay-science.txt"
+   },
+   {
+    "quote": "Man is a rope stretched between the animal and the Superman",
+    "text": "texts/zarathustra.txt"
+   },
+   {
+    "quote": "a rope over an abyss.",
+    "text": "texts/zarathustra.txt"
+   },
+   {
+    "quote": "There is no such thing as moral phenomena, but only a moral interpretation of phenomena.",
+    "text": "texts/beyond-good-and-evil.txt"
+   },
+   {
+    "quote": "That which does not kill me, makes me stronger.",
+    "text": "texts/twilight-of-the-idols.txt"
+   }
+  ],
+  "caption": "Friedrich Nietzsche in four books: The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil and Twilight of the Idols, one line from each.\n\nWhich line do you agree with? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #nietzsche #zarathustra #godisdead #quotes"
+ },
+ {
+  "id": "objectivist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Worldview",
+  "word": "Objectivist",
+  "pos": "noun",
+  "definition": "Someone who holds that meaning and value are real and part of reality, with nothing supernatural behind them; reason discovers them, and each person rightly pursues them for their own life.",
+  "called": "Objectivism, Ayn Rand’s philosophy: objective reality, reason, and rational self-interest.",
+  "caption": "Objectivist: someone who holds that meaning and value are real and part of reality, with nothing supernatural behind them; reason discovers them, and each person rightly pursues them for their own life.\n\nAre you one? Take the Worldview test at touchstoneatlas.com, link in bio.\n\n#philosophy #aynrand #objectivism #reason"
+ },
+ {
+  "id": "locke-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Knowledge",
+  "quote": "Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas",
+  "author": "John Locke",
+  "source": "An Essay Concerning Human Understanding, 1690",
+  "check": {
+   "text": "texts/locke-essay.txt"
+  },
+  "caption": "“Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas” John Locke, An Essay Concerning Human Understanding (1690).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #johnlocke #tabularasa #empiricism #quotes"
+ },
+ {
+  "id": "batman-vs-joker-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Versus",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Character vs character",
+    "title": "Batman vs the Joker",
+    "text": "From The Dark Knight (2008), directed by Christopher Nolan."
+   },
+   {
+    "type": "text",
+    "kicker": "The Joker",
+    "title": "Chaos",
+    "paras": [
+     "A terrifyingly unpredictable criminal whose scheme is to bring chaos to Gotham City.",
+     "Touchstone Atlas places him as an Absurdist: nothing gives life its meaning, and you live fully anyway, in revolt."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Batman",
+    "title": "Off limits",
+    "paras": [
+     "Bruce Wayne watched a gunman murder his parents and dedicated his life to fighting criminals.",
+     "Touchstone Atlas places him as an Absolutist: some acts are off limits whatever the consequences, even to prevent a disaster."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Side by side",
+    "items": [
+     [
+      "Even-handed Absolutist of Character",
+      "Batman · Ethics"
+     ],
+     [
+      "Absurdist",
+      "Joker · Meaning"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you side with Batman or the Joker?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Batman vs the Joker: on Touchstone Atlas, one is an Absolutist and the other an Absurdist.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #batman #joker #thedarkknight #ethics"
+ },
+ {
+  "id": "guardian-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Ethics",
+  "word": "Guardian",
+  "pos": "noun",
+  "definition": "Someone who holds that rules hold firm, but a big enough disaster can override them.",
+  "called": "moderate or threshold deontology; W. D. Ross’s prima facie duties, which can be outweighed.",
+  "caption": "Guardian: someone who holds that rules hold firm, but a big enough disaster can override them.\n\nAre you one? Take the Ethics test at touchstoneatlas.com, link in bio.\n\n#philosophy #ethics #deontology #moraldilemmas"
+ },
+ {
+  "id": "pascal-reed-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Meaning",
+  "quote": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed.",
+  "author": "Blaise Pascal",
+  "source": "Pensées, 1670",
+  "check": {
+   "text": "texts/pascal-pensees.txt"
+  },
+  "caption": "“Man is but a reed, the most feeble thing in nature; but he is a thinking reed.” Blaise Pascal, Pensées (1670).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #pascal #pensees #mind #quotes"
+ },
+ {
+  "id": "aristotle-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · 384–322 BCE",
+    "title": "Aristotle",
+    "text": "Greek philosopher and scientist, Plato’s student and the founder of the Lyceum."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Stagira, 384 BCE",
+    "paras": [
+     "His father, Nicomachus, was physician to the king of Macedonia.",
+     "After his father died in 367, he went to Athens and joined Plato’s Academy. He stayed until Plato died, in 348 or 347 BCE."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "Tutor and teacher",
+    "paras": [
+     "In 343 or 342 BCE, Philip II of Macedonia called him to Pella to tutor his 13-year-old son, the future Alexander the Great.",
+     "Back in Athens he founded his own school, the Lyceum. He later fled to Chalcis, saying he did not want the city that had executed Socrates to sin twice against philosophy, and died there in 322."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Works",
+    "title": "What survives",
+    "paras": [
+     "The works he published himself, including dialogues, are almost entirely lost.",
+     "What we have are works he did not write for publication, collected and preserved by others, among them the Nicomachean Ethics, the Politics and the Poetics."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Aristotle is a…",
+    "items": [
+     [
+      "Spiritual Communitarian Inherentist",
+      "Worldview"
+     ],
+     [
+      "Magnanimous",
+      "Ethics"
+     ],
+     [
+      "Engaged Realist of the Craft",
+      "Aesthetics"
+     ],
+     [
+      "Observer",
+      "Knowledge"
+     ],
+     [
+      "Non-Computational Wonderer",
+      "Mind"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Aristotle?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Aristotle (384–322 BCE) studied under Plato, tutored the young Alexander the Great, and founded the Lyceum.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #aristotle #ancientgreece #ethics #history"
+ },
+ {
+  "id": "transcendentalist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Worldview",
+  "word": "Transcendentalist",
+  "pos": "noun",
+  "definition": "Someone who holds that reality runs beyond matter, and that the individual reaches it on their own.",
+  "called": "Transcendentalism, the 19th-century New England movement of the self-reliant individual.",
+  "caption": "Transcendentalist: someone who holds that reality runs beyond matter, and that the individual reaches it on their own.\n\nAre you one? Take the Worldview test at touchstoneatlas.com, link in bio.\n\n#philosophy #transcendentalism #emerson #thoreau"
+ },
+ {
+  "id": "paine-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Politics",
+  "quote": "Society in every state is a blessing, but government even in its best state is but a necessary evil; in its worst state an intolerable one",
+  "author": "Thomas Paine",
+  "source": "Common Sense, 1776",
+  "check": {
+   "text": "texts/common-sense.txt"
+  },
+  "caption": "“Society in every state is a blessing, but government even in its best state is but a necessary evil; in its worst state an intolerable one” Thomas Paine, Common Sense (1776).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #thomaspaine #commonsense #government #quotes"
+ },
+ {
+  "id": "rousseau-on-hobbes-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Critique",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher on philosopher",
+    "title": "Rousseau on Hobbes",
+    "text": "Two pictures of human beings before government."
+   },
+   {
+    "type": "text",
+    "kicker": "Hobbes’s picture",
+    "title": "War of all against all",
+    "paras": [
+     "Without a power to keep them all in awe, Hobbes argued, people live in a war of every man against every man:",
+     "“And the life of man, solitary, poore, nasty, brutish, and short.”",
+     "Leviathan, 1651"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Rousseau’s reply",
+    "title": "Not wicked by nature",
+    "paras": [
+     "“Above all, let us not conclude, with Hobbes, that because man has no idea of goodness, he must be naturally wicked”",
+     "Discourse on the Origin of Inequality, 1755"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Where Hobbes went wrong",
+    "title": "The exact opposite",
+    "paras": [
+     "Rousseau argues that Hobbes gave natural man passions that are really the work of society.",
+     "Reasoned properly, he says, the state of nature would be the condition best suited to peace, and Hobbes said the exact opposite."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Side by side",
+    "items": [
+     [
+      "Authoritarian Conservative of the Homeland",
+      "Hobbes · Politics"
+     ],
+     [
+      "Statist Progressive of the Nation",
+      "Rousseau · Politics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you side with Hobbes or Rousseau?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "And the life of man, solitary, poore, nasty, brutish, and short.",
+    "text": "texts/leviathan.txt"
+   },
+   {
+    "quote": "during the time men live without a common Power to keep them all in awe, they are in that condition which is called Warre; and such a warre, as is of every man, against every man.",
+    "text": "texts/leviathan.txt"
+   },
+   {
+    "quote": "Above all, let us not conclude, with Hobbes, that because man has no idea of goodness, he must be naturally wicked",
+    "text": "texts/rousseau-social-contract.txt"
+   },
+   {
+    "quote": "the state of nature, being that in which the care for our own preservation is the least prejudicial to that of others, was consequently the best calculated to promote peace",
+    "text": "texts/rousseau-social-contract.txt"
+   },
+   {
+    "quote": "He does say the exact opposite",
+    "text": "texts/rousseau-social-contract.txt"
+   },
+   {
+    "quote": "passions which are the work of society",
+    "text": "texts/rousseau-social-contract.txt"
+   }
+  ],
+  "caption": "Hobbes said life without government would be “solitary, poore, nasty, brutish, and short.” Rousseau said Hobbes had it the wrong way around.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #hobbes #rousseau #stateofnature #politicalphilosophy"
+ },
+ {
+  "id": "hard-incompatibilist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Free Will",
+  "word": "Hard Incompatibilist",
+  "pos": "noun",
+  "definition": "Someone who holds that, whether or not the future is fixed, no one has the kind of freedom that deserved blame would require.",
+  "called": "hard incompatibilism, Derk Pereboom’s term.",
+  "caption": "Hard Incompatibilist: someone who holds that, whether or not the future is fixed, no one has the kind of freedom that deserved blame would require.\n\nAre you one? Take the Free Will test at touchstoneatlas.com, link in bio.\n\n#philosophy #freewill #determinism #moralresponsibility"
+ },
+ {
+  "id": "kant-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Ethics",
+  "quote": "Act only on that maxim whereby thou canst at the same time will that it should become a universal law.",
+  "author": "Immanuel Kant",
+  "source": "Groundwork of the Metaphysics of Morals, 1785",
+  "check": {
+   "text": "texts/kant-groundwork.txt"
+  },
+  "caption": "“Act only on that maxim whereby thou canst at the same time will that it should become a universal law.” Immanuel Kant, Groundwork of the Metaphysics of Morals (1785).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #kant #categoricalimperative #ethics #quotes"
+ },
+ {
+  "id": "diogenes-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · died c. 320 BCE",
+    "title": "Diogenes",
+    "text": "The model of the Cynics, a Greek school that rejected luxury and prized self-sufficiency."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Sinope",
+    "paras": [
+     "He was almost certainly forced into exile from Sinope with his father, and came to Athens.",
+     "He taught by his own example rather than by any system of thought."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "His mission",
+    "title": "Deface the currency",
+    "paras": [
+     "He made it his mission to “deface the currency”: to expose most conventional standards and beliefs as false and call people back to a simple, natural life.",
+     "Tradition says he searched for an honest man in broad daylight, carrying a lit lantern. Many of the stories about him are probably invented. He died around 320 BCE, probably at Corinth."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Diogenes is a…",
+    "items": [
+     [
+      "Naturalist Individualist Seeker",
+      "Worldview"
+     ],
+     [
+      "Samaritan",
+      "Ethics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Diogenes?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Diogenes of Sinope, the model of the Cynics, made it his mission to “deface the currency”: to expose the false standards most people live by.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #diogenes #cynicism #ancientgreece #history"
+ },
+ {
+  "id": "perennialist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Religion",
+  "word": "Perennialist",
+  "pos": "noun",
+  "definition": "Someone who holds that there is one impersonal ultimate, reached by many paths, through inner experience rather than institutions.",
+  "called": "the perennial philosophy, philosophia perennis.",
+  "caption": "Perennialist: someone who holds that there is one impersonal ultimate, reached by many paths, through inner experience rather than institutions.\n\nAre you one? Take the Religion test at touchstoneatlas.com, link in bio.\n\n#philosophy #religion #mysticism #perennialphilosophy"
+ },
+ {
+  "id": "descartes-cogito-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Idea",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Idea · Descartes",
+    "title": "I think, therefore I am",
+    "text": "How René Descartes got there, in Part IV of the Discourse on Method (1637)."
+   },
+   {
+    "type": "text",
+    "kicker": "Step one",
+    "title": "Doubt the senses",
+    "paras": [
+     "“…seeing that our senses sometimes deceive us, I was willing to suppose that there existed nothing really such as they presented to us”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Step two",
+    "title": "Doubt reason and waking life",
+    "paras": [
+     "Because people make mistakes even in simple geometry, he rejected as false every proof he had accepted.",
+     "Because the same thoughts come to us in dreams, he supposed that everything that had ever entered his mind was no more true than his dreams."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "What is left",
+    "title": "The thinker",
+    "paras": [
+     "“…whilst I thus wished to think that all was false, it was absolutely necessary that I, who thus thought, should be somewhat”",
+     "So: I think, therefore I am. He took it as the first principle of his philosophy."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Descartes is a…",
+    "items": [
+     [
+      "Reconciled Indeterminist of the Soul",
+      "Free Will"
+     ],
+     [
+      "Freethinker",
+      "Knowledge"
+     ],
+     [
+      "Non-Computational Hard Realist of the Rare Spark",
+      "Mind"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Descartes?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "seeing that our senses sometimes deceive us, I was willing to suppose that there existed nothing really such as they presented to us",
+    "text": "texts/descartes-discourse.txt"
+   },
+   {
+    "quote": "whilst I thus wished to think that all was false, it was absolutely necessary that I, who thus thought, should be somewhat",
+    "text": "texts/descartes-discourse.txt"
+   },
+   {
+    "quote": "rejected as false all the reasonings I had hitherto taken for demonstrations",
+    "text": "texts/descartes-discourse.txt"
+   },
+   {
+    "quote": "had in them no more truth than the illusions of my dreams",
+    "text": "texts/descartes-discourse.txt"
+   },
+   {
+    "quote": "as the first principle of the philosophy of which I was in search",
+    "text": "texts/descartes-discourse.txt"
+   }
+  ],
+  "caption": "How Descartes got to “I think, therefore I am”: doubt the senses, doubt every proof, doubt that you are awake, and see what is left.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #descartes #cogito #doubt #epistemology"
+ },
+ {
+  "id": "hume-custom-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Knowledge",
+  "quote": "Custom, then, is the great guide of human life.",
+  "author": "David Hume",
+  "source": "An Enquiry concerning Human Understanding, 1748",
+  "check": {
+   "text": "texts/hume-enquiry.txt"
+  },
+  "caption": "“Custom, then, is the great guide of human life.” David Hume, An Enquiry concerning Human Understanding (1748).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #davidhume #empiricism #habit #quotes"
+ },
+ {
+  "id": "augustine-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · 354–430",
+    "title": "Augustine",
+    "text": "Bishop of Hippo and one of the Latin Fathers of the Christian church."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Tagaste, 354",
+    "paras": [
+     "Tagaste was a small Roman town in North Africa, in what is now Algeria. His mother, Monica, was a Christian; his father was baptized only on his deathbed.",
+     "He studied at Carthage. In his late teens he joined the Manichaeans, a sect he left about ten years later."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "Milan to Hippo",
+    "paras": [
+     "He became imperial professor of rhetoric at Milan, where Ambrose baptized him in 387.",
+     "Back in Africa he was made a priest at Hippo in 391 and became its bishop in 395 or 396. He held the office until he died, in 430."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "In his words",
+    "title": "Restless",
+    "paras": [
+     "“Thou madest us for Thyself, and our heart is restless, until it repose in Thee.”",
+     "Confessions, Book I"
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "Works",
+    "title": "Known for",
+    "items": [
+     [
+      "Confessions",
+      "c. 400"
+     ],
+     [
+      "The City of God",
+      "c. 413–426"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Augustine is a…",
+    "items": [
+     [
+      "Transcendent Communal Inherentist",
+      "Worldview"
+     ],
+     [
+      "Orthodox Theist of the Fold",
+      "Religion"
+     ],
+     [
+      "Skeptical Probabilist of the Soul",
+      "Free Will"
+     ],
+     [
+      "Fideist Rationalist of Shared Knowledge",
+      "Knowledge"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Augustine?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+    "text": "texts/augustine-confessions.txt"
+   }
+  ],
+  "caption": "Augustine (354–430) left the Manichaeans, was baptized in Milan, and spent his last decades as bishop of Hippo. He wrote the Confessions and The City of God.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #augustine #confessions #christianity #history"
+ },
+ {
+  "id": "pessimist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Meaning",
+  "word": "Pessimist",
+  "pos": "noun",
+  "definition": "Someone who holds that little or nothing makes life worth it, and that release is better than more of it.",
+  "called": "",
+  "caption": "Pessimist: someone who holds that little or nothing makes life worth it, and that release is better than more of it.\n\nAre you one? Take the Meaning test at touchstoneatlas.com, link in bio.\n\n#philosophy #pessimism #schopenhauer #meaningoflife"
+ },
+ {
+  "id": "camus-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Writer",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Writer · 1913–1960",
+    "title": "Albert Camus",
+    "text": "French novelist, essayist and playwright, author of The Stranger, The Plague and The Fall."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Mondovi, Algeria, 1913",
+    "paras": [
+     "Less than a year after he was born, his father was killed in World War I, at the First Battle of the Marne. His mother did housework to support the family.",
+     "A primary-school teacher, Louis Germain, helped him win a scholarship to the high school in Algiers. Camus dedicated his Nobel Prize speech to him 34 years later."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "The absurd",
+    "paras": [
+     "He registered as a philosophy student at the University of Algiers. Attacks of tuberculosis ended his sports and cut short his hopes of a university career.",
+     "In 1942 he published his first novel, The Stranger, and The Myth of Sisyphus, an essay on the sense of the “absurd.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Later life",
+    "title": "Rebellion",
+    "paras": [
+     "In The Rebel (1951) he set moral and metaphysical rebellion against political revolution. The book drew bitter hostility from Marxist critics and from Jean-Paul Sartre.",
+     "He received the Nobel Prize for Literature in 1957, at 44. Less than three years later, on January 4, 1960, he was killed in a car accident near Sens, France."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "Works",
+    "title": "Known for",
+    "items": [
+     [
+      "The Stranger",
+      "1942"
+     ],
+     [
+      "The Myth of Sisyphus",
+      "1942"
+     ],
+     [
+      "The Plague",
+      "1947"
+     ],
+     [
+      "The Rebel",
+      "1951"
+     ],
+     [
+      "The Fall",
+      "1956"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Camus is an…",
+    "items": [
+     [
+      "Absurdist",
+      "Meaning"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Camus?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Albert Camus (1913–1960) lost his father in World War I before he was a year old, wrote The Stranger and The Myth of Sisyphus, and won the Nobel Prize at 44.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #camus #absurdism #existentialism #history"
+ },
+ {
+  "id": "chesterton-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Mind",
+  "quote": "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason.",
+  "author": "G. K. Chesterton",
+  "source": "Orthodoxy, 1908",
+  "check": {
+   "text": "texts/orthodoxy.txt"
+  },
+  "caption": "“The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason.” G. K. Chesterton, Orthodoxy, 1908.\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #chesterton #orthodoxy #reason #quotes"
+ },
+ {
+  "id": "trolley-problem-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Idea",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Idea · Philippa Foot",
+    "title": "The trolley problem",
+    "text": "Five lives against one, and the question of why we answer differently in cases that look the same."
+   },
+   {
+    "type": "text",
+    "kicker": "1967",
+    "title": "The tram driver",
+    "paras": [
+     "The British philosopher Philippa Foot imagined the driver of a runaway tram who can only steer from one narrow track onto another. Five men are working on one track and one man on the other.",
+     "Foot said we would answer without hesitation that the driver should steer for the track with one man on it."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The twist",
+    "title": "The judge",
+    "paras": [
+     "Now a judge faces rioters who will kill five hostages unless a culprit is found for a crime. The real culprit is unknown. The judge could stop the bloodshed only by framing an innocent man and having him executed.",
+     "Again it is one life for five, yet most of us would be appalled. The trolley problem asks why."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Foot’s answer",
+    "title": "Harming and helping",
+    "paras": [
+     "Foot argued that the duty not to harm people weighs far more than the duty to help them.",
+     "The driver will kill either five or one, so he should kill the fewer. The judge would kill one to save five, and the duty not to kill wins."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "1976 and 1985",
+    "title": "The footbridge",
+    "paras": [
+     "The American philosopher Judith Jarvis Thomson named it the trolley problem and added new versions. In one, the only way to stop the trolley is to push a heavy man off a footbridge into its path.",
+     "Most people say a bystander may throw a switch to save the five, but that pushing the man is wrong."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Philippa Foot is a…",
+    "items": [
+     [
+      "Guardian of Virtue",
+      "Ethics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you pull the switch?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "The trolley problem: a runaway tram, five lives against one. Philippa Foot posed it in 1967, and Judith Jarvis Thomson added the man on the footbridge.\n\nWould you pull the switch? Would you push? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #trolleyproblem #ethics #philippafoot #moraldilemma"
+ },
+ {
+  "id": "rationalist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Knowledge",
+  "word": "Rationalist",
+  "pos": "noun",
+  "definition": "Someone who holds that the deepest truths are known by reason, not learned from the senses.",
+  "called": "",
+  "caption": "Rationalist: someone who holds that the deepest truths are known by reason, not learned from the senses.\n\nAre you one? Take the Knowledge test at touchstoneatlas.com, link in bio.\n\n#philosophy #rationalism #epistemology #knowledge"
+ },
+ {
+  "id": "adam-smith-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Economics",
+  "quote": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+  "author": "Adam Smith",
+  "source": "The Wealth of Nations, 1776",
+  "check": {
+   "text": "texts/wealth-of-nations.txt"
+  },
+  "caption": "“It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.” Adam Smith, The Wealth of Nations, 1776.\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #adamsmith #wealthofnations #economics #quotes"
+ },
+ {
+  "id": "valjean-vs-javert-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Character vs character",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Character vs character",
+    "title": "Valjean vs Javert",
+    "text": "From Les Misérables (1862), Victor Hugo’s novel."
+   },
+   {
+    "type": "text",
+    "kicker": "Jean Valjean",
+    "title": "The convict",
+    "paras": [
+     "He spends 19 years in the galleys: five for breaking a window and taking a loaf of bread, the rest for trying to escape.",
+     "Freed, he steals a bishop’s silver. When the police bring him back, the bishop says the silver was a gift, adds his silver candlesticks, and tells him:",
+     "“Jean Valjean, my brother, you no longer belong to evil, but to good.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Javert",
+    "title": "The law",
+    "paras": [
+     "Valjean reforms and becomes a successful industrialist and mayor of a northern town. The police inspector Javert pursues him relentlessly.",
+     "“Javert’s ideal, was not to be human, to be grand, to be sublime; it was to be irreproachable.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The turn",
+    "title": "Mercy for mercy",
+    "paras": [
+     "Valjean is given the chance to kill Javert and sets him free instead. Later Javert lets Valjean go, against every rule of the police.",
+     "Javert cannot reconcile what he has done with the law he served. He throws himself into the Seine."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Side by side",
+    "items": [
+     [
+      "Loyal Consequentialist of Conduct → Even-handed Guardian of Virtue",
+      "Valjean · Ethics"
+     ],
+     [
+      "Deontologist → Cosmopolitan Guardian of Conduct",
+      "Javert · Ethics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you side with Valjean or Javert?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "Jean Valjean, my brother, you no longer belong to evil, but to good.",
+    "text": "texts/les-miserables.txt"
+   },
+   {
+    "quote": "Javert's ideal, was not to be human, to be grand, to be sublime; it was to be irreproachable.",
+    "text": "texts/les-miserables.txt"
+   }
+  ],
+  "caption": "Jean Valjean and Javert, from Victor Hugo’s Les Misérables: the convict who is shown mercy and the inspector who lives by the law. On Touchstone Atlas, both of them change.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #lesmiserables #victorhugo #jeanvaljean #ethics"
+ },
+ {
+  "id": "utilitarian-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Ethics",
+  "word": "Utilitarian",
+  "pos": "noun",
+  "definition": "Someone who holds that the right act is the one that does the most good, with everyone counted equally.",
+  "called": "Utilitarianism, the classic form of consequentialism.",
+  "caption": "Utilitarian: someone who holds that the right act is the one that does the most good, with everyone counted equally.\n\nAre you one? Take the Ethics test at touchstoneatlas.com, link in bio.\n\n#philosophy #utilitarianism #ethics #bentham"
+ },
+ {
+  "id": "lord-henry-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Ethics",
+  "quote": "The only way to get rid of a temptation is to yield to it.",
+  "author": "Lord Henry Wotton",
+  "source": "Oscar Wilde, The Picture of Dorian Gray",
+  "check": {
+   "text": "texts/dorian-gray.txt"
+  },
+  "caption": "“The only way to get rid of a temptation is to yield to it.” Lord Henry Wotton, in Oscar Wilde’s The Picture of Dorian Gray.\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #oscarwilde #doriangray #temptation #quotes"
+ },
+ {
+  "id": "michael-corleone-arc-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Character arc",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Character arc",
+    "title": "Michael Corleone",
+    "text": "From The Godfather (1972), directed by Francis Ford Coppola from Mario Puzo’s 1969 novel."
+   },
+   {
+    "type": "text",
+    "kicker": "Where he starts",
+    "title": "Outside the family business",
+    "paras": [
+     "Michael is the youngest son of Don Vito Corleone and has distanced himself from the family business. He comes to his sister’s wedding with his girlfriend, Kay."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "What pulls him in",
+    "title": "His father is shot",
+    "paras": [
+     "Gunmen from a rival family nearly kill Vito. Michael saves him from a second attempt in the hospital.",
+     "He then kills a corrupt police captain and the man who ordered the hit, and flees to Sicily as a gang war breaks out."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Where he ends",
+    "title": "The new don",
+    "paras": [
+     "He returns home, marries Kay and succeeds his father as don.",
+     "After bringing the family prosperity, he sets out to wipe out everyone who ever attacked the Corleones."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Michael, start to end",
+    "items": [
+     [
+      "Even-handed Guardian of Character → Machiavellian",
+      "Ethics"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "What changed",
+    "title": "From rules to survival",
+    "paras": [
+     "A Guardian holds that rules hold firm, but a big enough disaster can override them.",
+     "A Machiavellian holds that outcomes decide, and your own people come first; whatever protects them is justified."
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Michael Corleone?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Michael Corleone starts The Godfather outside the family business and ends it as the don. On Touchstone Atlas he goes from Guardian to Machiavellian.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #thegodfather #michaelcorleone #alpacino #ethics"
+ },
+ {
+  "id": "anarchist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Politics",
+  "word": "Anarchist",
+  "pos": "noun",
+  "definition": "Someone who holds that no one has the right to rule over others, and that society should run without a state.",
+  "called": "",
+  "caption": "Anarchist: someone who holds that no one has the right to rule over others, and that society should run without a state.\n\nAre you one? Take the Politics test at touchstoneatlas.com, link in bio.\n\n#philosophy #anarchism #politics #politicalphilosophy"
+ },
+ {
+  "id": "ship-of-theseus-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Idea",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Idea · Plutarch",
+    "title": "The Ship of Theseus",
+    "text": "If every plank of a ship is replaced, one at a time, is it still the same ship?"
+   },
+   {
+    "type": "text",
+    "kicker": "The story",
+    "title": "Plank by plank",
+    "paras": [
+     "Plutarch writes that the Athenians kept the thirty-oared ship of Theseus up to the time of Demetrius Phalereus:",
+     "“They constantly removed the decayed part of her timbers, and renewed them with sound wood, so that the ship became an illustration to philosophers of the doctrine of growth and change, as some argued that it remained the same, and others, that it did not remain the same.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The twist",
+    "title": "Hobbes’s second ship",
+    "paras": [
+     "Thomas Hobbes imagined someone collecting the old planks and putting them back together in their original arrangement.",
+     "Now there are two ships. Which one is the Ship of Theseus?"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Why it is hard",
+    "title": "Both answers pull",
+    "paras": [
+     "Some say the ship on display, since ships can survive having their parts replaced. Others say the reassembled one, since things can survive being taken apart and put back together.",
+     "Taken together, the two answers mean the ship survives twice over."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Now ask it about yourself",
+    "title": "Are you the same person?",
+    "paras": [
+     "The Free Will test on Touchstone Atlas asks the same question about you.",
+     "If you are one lasting subject, the same through all your changes, you are “of the Soul.” If there is no lasting self, only a stream of thoughts, feelings and perceptions, you are “of the Stream.”"
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Which ship is the real one?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "They constantly removed the decayed part of her timbers, and renewed them with sound wood, so that the ship became an illustration to philosophers of the doctrine of growth and change, as some argued that it remained the same, and others, that it did not remain the same.",
+    "text": "texts/plutarch-lives.txt"
+   },
+   {
+    "quote": "the thirty-oared ship, in which Theseus sailed with the youths, and came back safe, was kept by the Athenians up to the time of Demetrius Phalereus",
+    "text": "texts/plutarch-lives.txt"
+   }
+  ],
+  "caption": "The Ship of Theseus: replace every plank one by one, then rebuild the old planks into a second ship. Which one is the original?\n\nWhich ship is it? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #shipoftheseus #identity #plutarch #thoughtexperiment"
+ },
+ {
+  "id": "tolstoy-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Meaning",
+  "quote": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+  "author": "Leo Tolstoy",
+  "source": "Anna Karenina, opening line",
+  "check": {
+   "text": "texts/anna-karenina.txt"
+  },
+  "caption": "“Happy families are all alike; every unhappy family is unhappy in its own way.” Leo Tolstoy, the opening line of Anna Karenina.\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #tolstoy #annakarenina #family #quotes"
+ },
+ {
+  "id": "dostoevsky-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Writer",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Writer · 1821–1881",
+    "title": "Fyodor Dostoevsky",
+    "text": "Russian novelist, author of Crime and Punishment and The Brothers Karamazov."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Moscow, 1821",
+    "paras": [
+     "He gave up an engineering career early in order to write.",
+     "His first book, the novella Poor Folk (1846), led Vissarion Belinsky, the most influential critic of the day, to hail him as the great new talent of Russian literature."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "1849",
+    "title": "Sentenced to be shot",
+    "paras": [
+     "In 1847 he began attending the Petrashevsky Circle, a group of intellectuals who discussed utopian socialism. On April 23, 1849, he and the other members were arrested.",
+     "He was sentenced to be shot and reprieved at the last moment. He spent four years at hard labor in Siberia, where his religious faith deepened."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Later life",
+    "title": "The great novels",
+    "paras": [
+     "The House of the Dead (1862) is based on his imprisonment, and The Gambler (1866) on his own gambling addiction.",
+     "By the end of his life he had been acclaimed one of Russia’s greatest writers. He died in St. Petersburg in 1881."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "Works",
+    "title": "Known for",
+    "items": [
+     [
+      "Notes from Underground",
+      "1864"
+     ],
+     [
+      "Crime and Punishment",
+      "1866"
+     ],
+     [
+      "The Idiot",
+      "1869"
+     ],
+     [
+      "The Possessed",
+      "1872"
+     ],
+     [
+      "The Brothers Karamazov",
+      "1880"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Dostoevsky is an…",
+    "items": [
+     [
+      "Assured Affirmer of Eternity",
+      "Meaning"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "His characters on the map",
+    "items": [
+     [
+      "Raskolnikov",
+      "Crime and Punishment"
+     ],
+     [
+      "Ivan and Alyosha Karamazov",
+      "The Brothers Karamazov"
+     ],
+     [
+      "Father Zosima",
+      "The Brothers Karamazov"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Dostoevsky?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Fyodor Dostoevsky (1821–1881) was sentenced to be shot in 1849, reprieved at the last moment, and sent to hard labor in Siberia. He went on to write Crime and Punishment and The Brothers Karamazov.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #dostoevsky #russianliterature #crimeandpunishment #history"
+ },
+ {
+  "id": "panpsychist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Mind",
+  "word": "Panpsychist",
+  "pos": "noun",
+  "definition": "Someone who holds that experience is real and basic, found in some form throughout nature.",
+  "called": "",
+  "caption": "Panpsychist: someone who holds that experience is real and basic, found in some form throughout nature.\n\nAre you one? Take the Mind test at touchstoneatlas.com, link in bio.\n\n#philosophy #panpsychism #consciousness #philosophyofmind"
+ },
+ {
+  "id": "bacon-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Knowledge",
+  "quote": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested",
+  "author": "Francis Bacon",
+  "source": "Essays, “Of Studies”",
+  "check": {
+   "text": "texts/bacon-essays.txt"
+  },
+  "caption": "“Some books are to be tasted, others to be swallowed, and some few to be chewed and digested” Francis Bacon, Essays, “Of Studies.”\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #francisbacon #books #reading #quotes"
+ },
+ {
+  "id": "oedipus-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Character",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Character · Greek tragedy",
+    "title": "Oedipus",
+    "text": "The king of Thebes who unknowingly killed his father and married his mother, best known from Sophocles’ Oedipus the King."
+   },
+   {
+    "type": "text",
+    "kicker": "The prophecy",
+    "title": "Running from fate",
+    "paras": [
+     "An oracle warned Laius, king of Thebes, that his son would kill him, so the baby was left to die on a mountain. A shepherd took pity on him, and the king of Corinth raised him as his own son.",
+     "As a young man Oedipus learned at Delphi that he was fated to kill his father and marry his mother. Believing the king and queen of Corinth were his parents, he resolved never to return to Corinth."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The road",
+    "title": "Into it",
+    "paras": [
+     "On the road toward Thebes he met Laius, who provoked a quarrel, and Oedipus killed him without knowing who he was.",
+     "He then solved the riddle of the Sphinx and was rewarded with the throne of Thebes and the hand of the widowed queen, Jocasta: his mother."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "The truth",
+    "title": "His own sentence",
+    "paras": [
+     "When a plague struck Thebes, the oracle blamed the murder of Laius. Oedipus sentenced the murderer to exile and cursed him, not knowing he was judging himself.",
+     "When the truth came out, Jocasta took her own life and Oedipus blinded himself."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "In his words",
+    "title": "Fate or choice?",
+    "paras": [
+     "“Apollo, friend, Apollo, he it was / That brought these ills to pass; / But the right hand that dealt the blow / Was mine, none other.”",
+     "Oedipus the King"
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Oedipus is a…",
+    "items": [
+     [
+      "Hopeful Quietist of Finitude",
+      "Meaning"
+     ],
+     [
+      "Compatibilist",
+      "Free Will"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Oedipus?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "Apollo, friend, Apollo, he it was",
+    "text": "texts/oedipus-trilogy.txt"
+   },
+   {
+    "quote": "That brought these ills to pass;",
+    "text": "texts/oedipus-trilogy.txt"
+   },
+   {
+    "quote": "But the right hand that dealt the blow",
+    "text": "texts/oedipus-trilogy.txt"
+   },
+   {
+    "quote": "Was mine, none other.",
+    "text": "texts/oedipus-trilogy.txt"
+   }
+  ],
+  "caption": "Oedipus ran from the prophecy that he would kill his father and marry his mother, and ran straight into it. Was it fate, or was it him?\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #oedipus #sophocles #greektragedy #freewill"
  }
 ]
