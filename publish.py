@@ -1,14 +1,23 @@
 """Post the next queued card to Instagram. Run once a day by .github/workflows/publish.yml.
 
-Env: IG_TOKEN (seed token from Meta), TOKEN_KEY (encrypts token.enc), IMAGE_BASE (public URL of out/),
-     IG_API (default https://graph.instagram.com/v26.0), DRY_RUN=1 to stop before calling Instagram, TODAY=YYYY-MM-DD for tests.
-The token lives encrypted in token.enc and is refreshed every 7 days, so it never reaches its 60-day expiry.
+Env: IG_TOKEN (token from Meta), TOKEN_KEY (encrypts token.enc), IMAGE_BASE (public URL of out/),
+     IG_API (overrides the API host, for tests), DRY_RUN=1 to stop before posting, TODAY=YYYY-MM-DD for tests.
+Two kinds of token work:
+  - Unified login (starts EAA, apps made since late Oct 2026): graph.facebook.com, set to never expire, needs
+    "ig_user_id" in config.json. Not refreshable through the API.
+  - Instagram login (starts IGAA, older apps): graph.instagram.com, 60 days, refreshed here every 7 days.
+The token lives encrypted in token.enc. Every run, even paused, checks the token still works.
 """
 import json, os, sys, time, hashlib, subprocess, datetime, pathlib, urllib.request, urllib.parse, urllib.error
 from render import image_names, ROOT
 
-API = os.environ.get('IG_API', 'https://graph.instagram.com/v26.0').rstrip('/')
-API_ROOT = API.rsplit('/', 1)[0] if API.rsplit('/', 1)[-1].startswith('v') else API   # refresh endpoint has no version
+VERSION = 'v27.0'
+API = API_ROOT = ''   # set in main() from the token kind
+def set_api(kind):
+    global API, API_ROOT
+    host = os.environ.get('IG_API') or ('https://graph.facebook.com' if kind == 'unified' else 'https://graph.instagram.com')
+    API_ROOT = host.rstrip('/'); API = f'{API_ROOT}/{VERSION}'
+kind_of = lambda tok: 'unified' if tok.startswith('EAA') else 'iglogin'
 TODAY = os.environ.get('TODAY') or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 POSTED, TOKEN_FILE, CONFIG, ERR = ROOT / 'posted.json', ROOT / 'token.enc', ROOT / 'config.json', ROOT / 'last-error.txt'
 WAIT, TRIES = float(os.environ.get('POLL_SECONDS', 15)), 20          # container polling: every 15 s, up to 5 min
@@ -46,7 +55,8 @@ def save_token(t):
     TOKEN_FILE.write_bytes(openssl([], json.dumps(t).encode()))
 
 def maybe_refresh(t):
-    """Refresh weekly. A refreshed token is good for 60 days from the refresh."""
+    """Instagram-login tokens: refresh weekly (good for 60 days from each refresh). Unified tokens: nothing to do."""
+    if kind_of(t['token']) == 'unified': return t, None
     if (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(t['refreshed'])).days < 7: return t, None
     try:
         r = call('GET', f'{API_ROOT}/refresh_access_token', {'grant_type': 'ig_refresh_token', 'access_token': t['token']})
@@ -74,9 +84,16 @@ def wait_container(cid, tok):
         time.sleep(WAIT)
     raise Fail(f'container {cid} still not ready after {TRIES * WAIT:.0f} s')
 
-def publish(post, tok, base):
+def whoami(tok, cfg):
+    """(Instagram user id, username). Proves the token works."""
+    if kind_of(tok) == 'unified':
+        uid = str(cfg.get('ig_user_id', '')).strip()
+        if not uid: raise Fail('unified-login token needs "ig_user_id" in config.json')
+        return uid, call('GET', f'{API}/{uid}', {'fields': 'username', 'access_token': tok}).get('username', '')
     me = call('GET', f'{API}/me', {'fields': 'user_id,username', 'access_token': tok})
-    uid = me['user_id']
+    return me['user_id'], me.get('username', '')
+
+def publish(post, tok, base, uid):
     urls = [f'{base}{n}.jpg' for n in image_names(post)]
     for u in urls: wait_url(u)
     if len(urls) == 1:
@@ -92,7 +109,7 @@ def publish(post, tok, base):
         # a timeout can hide a success: never post twice
         if call('GET', f'{API}/{cid}', {'fields': 'status_code', 'access_token': tok}).get('status_code') == 'PUBLISHED': mid = 'unknown (published)'
         else: raise
-    return me.get('username', ''), mid
+    return mid
 
 
 def main():
@@ -104,9 +121,13 @@ def main():
         if cfg.get('paused'): print('paused, and no token yet'); return notes
         raise Fail('no Instagram token: add the IG_TOKEN secret')
     # the token is refreshed even on days nothing posts (paused, empty queue), so a long gap never kills it
-    t, warn = maybe_refresh(load_token())
-    save_token(t)
+    t = load_token()
+    set_api(kind_of(t['token']))
+    t, warn = maybe_refresh(t)
+    save_token(t)                       # saved before posting, so a refreshed token is never lost
     if warn: notes.append(warn)
+    uid, user = whoami(t['token'], cfg)  # proves the token still works, even on paused days
+    print(f"token works for @{user} ({kind_of(t['token'])} login)")
     if cfg.get('paused'): print('paused in config.json; nothing posted'); return notes
     if any(x['date'] == TODAY for x in posted): print('already posted today'); return notes
     done = {x['id'] for x in posted}
@@ -115,7 +136,7 @@ def main():
     post = queue[0]
     if post.get('date', TODAY) > TODAY: print(f"next post {post['id']} is held until {post['date']}"); return notes
     if os.environ.get('DRY_RUN'): print('dry run: would post', post['id'], [f'{n}.jpg' for n in image_names(post)]); return notes
-    user, mid = publish(post, t['token'], os.environ['IMAGE_BASE'])
+    mid = publish(post, t['token'], os.environ['IMAGE_BASE'], uid)
     posted.append({'id': post['id'], 'date': TODAY, 'media_id': mid})
     POSTED.write_text(json.dumps(posted, indent=1) + '\n')
     left = len(queue) - 1
