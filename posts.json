@@ -1,0 +1,118 @@
+[
+ {
+  "id": "mill-carousel",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · 1806–1873",
+    "title": "John Stuart Mill",
+    "text": "English philosopher, economist and Member of Parliament."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in London, 1806",
+    "paras": [
+     "His father, James Mill, taught him at home. He started Greek at three and Latin by eight.",
+     "At twenty he went through what he later called a crisis in his mental history. A passage in Marmontel’s memoirs first moved him to tears and lightened it. Later he found in Wordsworth’s poems “a medicine for my state of mind.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "Civil servant, then MP",
+    "paras": [
+     "Worked almost 35 years at the East India Company.",
+     "Elected MP for Westminster in 1865. In 1867 he moved to change “man” to “person” in the Reform Bill so women could vote. Parliament voted it down, 196 to 73."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "Works",
+    "title": "Known for",
+    "items": [
+     [
+      "A System of Logic",
+      "1843"
+     ],
+     [
+      "On Liberty",
+      "1859"
+     ],
+     [
+      "Utilitarianism",
+      "1861"
+     ],
+     [
+      "The Subjection of Women",
+      "1869"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Mill is a…",
+    "items": [
+     [
+      "Effective Altruist",
+      "Ethics"
+     ],
+     [
+      "Libertarian Progressive of Many Peoples",
+      "Politics"
+     ],
+     [
+      "Freethinker",
+      "Knowledge"
+     ],
+     [
+      "Self-Owner",
+      "Applied Ethics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Mill?",
+    "text": "Take the tests and see which philosophers you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "a medicine for my state of mind",
+    "text": "texts/mill-autobiography.txt"
+   }
+  ],
+  "caption": "John Stuart Mill (1806–1873): On Liberty, Utilitarianism, and the 1867 motion in Parliament to let women vote.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #johnstuartmill #onliberty #utilitarianism #ethics"
+ },
+ {
+  "id": "moralist-word",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Applied Ethics",
+  "word": "Moralist",
+  "pos": "noun",
+  "definition": "Someone who holds that some things should not be allowed even when every adult involved freely agrees.",
+  "called": "legal moralism; strong paternalism; the dignity view.",
+  "caption": "Moralist: someone who holds that some things should not be allowed even when every adult involved freely agrees.\n\nAre you one? The Applied Ethics test at touchstoneatlas.com will tell you. Link in bio.\n\n#philosophy #ethics #appliedethics #moralphilosophy"
+ },
+ {
+  "id": "mill-quote",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Applied Ethics",
+  "quote": "Over himself, over his own body and mind, the individual is sovereign.",
+  "author": "John Stuart Mill",
+  "source": "On Liberty, 1859",
+  "check": {
+   "text": "texts/on-liberty.txt"
+  },
+  "caption": "“Over himself, over his own body and mind, the individual is sovereign.” John Stuart Mill, On Liberty (1859).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #johnstuartmill #onliberty #liberty #quotes"
+ }
+]

@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.top{display:flex;justify-content:space-between;align-items:baseline}
+.count{font-family:SS;font-weight:600;font-size:26px;letter-spacing:.12em;color:var(--muted)}
+.name{font-family:CG;font-weight:600;font-size:150px;line-height:.98}
+.h{font-family:CG;font-weight:600;font-size:100px;line-height:1.02}
+.p{font-family:CG;font-weight:500;font-size:56px;line-height:1.3}
+.p+.p{margin-top:34px}
+.sub{font-family:CG;font-weight:500;font-style:italic;font-size:56px;line-height:1.3;color:var(--muted)}
+.item{padding:26px 0;border-top:2px solid var(--line)}
+.item:last-child{border-bottom:2px solid var(--line)}
+.item .t{font-family:CG;font-weight:600;font-size:60px;line-height:1.1}
+.item .s{font-family:SS;font-weight:500;font-size:30px;letter-spacing:.06em;color:var(--muted);margin-top:8px}
+.cta{margin-top:56px;display:inline-block;padding:26px 40px;border:3px solid var(--accent);border-radius:8px;font-family:SS;font-weight:600;font-size:38px;color:var(--accent)}
+.swipe{position:absolute;right:100px;bottom:170px;font-family:SS;font-weight:600;font-size:30px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+</style></head><body class="{{theme}}"><div class="card">
+<div class="top"><div class="kicker">{{kicker}}</div><div class="count">{{count}}</div></div>
+<div class="body"><div class="fit">{{content}}</div></div>
+{{swipe}}
+<div class="foot"><img src="logo.png">Touchstone Atlas<span class="url">touchstoneatlas.com</span></div>
+</div></body></html>

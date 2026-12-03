@@ -1,0 +1,5 @@
+templates/_*.html
+last-error.txt
+notes.txt
+msg.json
+__pycache__/
