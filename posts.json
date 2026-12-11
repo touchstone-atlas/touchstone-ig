@@ -380,11 +380,11 @@
     "title": "Nietzsche is a…",
     "items": [
      [
-      "Egoist Creator",
+      "Materialist Independent Creator",
       "Worldview"
      ],
      [
-      "Magnanimous",
+      "Devoted Utilitarian of Character",
       "Ethics"
      ],
      [
@@ -392,7 +392,7 @@
       "Meaning"
      ],
      [
-      "Incompatibilist Causalist of the Stream",
+      "Hard Determinist",
       "Free Will"
      ],
      [
@@ -498,11 +498,11 @@
     "title": "Hume is a…",
     "items": [
      [
-      "Naturalist Communal Maker",
+      "Naturalist Communitarian Creator",
       "Worldview"
      ],
      [
-      "Devoted Consequentialist of Virtue",
+      "Loyal Consequentialist of Virtue",
       "Ethics"
      ],
      [
@@ -612,7 +612,7 @@
     "title": "Kant is a…",
     "items": [
      [
-      "Independent Seeker",
+      "Transcendentalist Seeker",
       "Worldview"
      ],
      [
@@ -620,7 +620,7 @@
       "Ethics"
      ],
      [
-      "Incompatibilist Causalist of the Soul",
+      "Skeptical Probabilist of the Self",
       "Free Will"
      ],
      [
@@ -786,7 +786,7 @@
     "title": "Plato is a…",
     "items": [
      [
-      "Transcendent Communal Inherentist",
+      "Traditionalist Inherentist",
       "Worldview"
      ],
      [
@@ -902,7 +902,7 @@
       "Meaning"
      ],
      [
-      "Reconciled Determinist of the Current",
+      "Reconciled Determinist of the Soul",
       "Free Will"
      ],
      [
@@ -1080,20 +1080,12 @@
     "title": "Epicurus is a…",
     "items": [
      [
-      "Materialist Independent Maker",
+      "Materialist Independent Creator",
       "Worldview"
      ],
      [
-      "Loyal Consequentialist of Character",
-      "Ethics"
-     ],
-     [
-      "Hopeful Quietist of Mortality",
+      "Hopeful Ponderer of Mortality",
       "Meaning"
-     ],
-     [
-      "Metaphysical Libertarian",
-      "Free Will"
      ]
     ]
    },
@@ -1278,7 +1270,7 @@
     "title": "Mill is a…",
     "items": [
      [
-      "Effective Altruist",
+      "Cosmopolitan Utilitarian of Character",
       "Ethics"
      ],
      [
@@ -1391,7 +1383,7 @@
     "title": "Side by side",
     "items": [
      [
-      "Transcendent Communal Inherentist",
+      "Traditionalist Inherentist",
       "Plato · Worldview"
      ],
      [
@@ -1492,7 +1484,7 @@
     "title": "Hobbes is a…",
     "items": [
      [
-      "Materialist Communal Creator",
+      "Naturalist Creator",
       "Worldview"
      ],
      [
@@ -1549,9 +1541,9 @@
    {
     "type": "text",
     "kicker": "Where she starts",
-    "title": "Fixed in advance",
+    "title": "Fixed by the past",
     "paras": [
-     "Touchstone Atlas places Dolores, at the start of the series, as a Skeptical Determinist: everything, every choice included, is fixed in advance by what came before."
+     "Touchstone Atlas places Dolores, at the start of the series, as a Causalist: she leans toward thinking that everything, her choices included, is fixed by what came before."
     ]
    },
    {
@@ -1559,8 +1551,8 @@
     "kicker": "Where she ends",
     "title": "An open future",
     "paras": [
-     "By the series finale it places her as a Skeptical Indeterminist: not everything is fixed in advance, and the future is genuinely open.",
-     "Her worldview moves too: from Inherentist, for whom value is there to be discovered, to Creator, for whom values exist because someone creates them."
+     "By the series finale it places her as an Indeterminist: not everything is fixed in advance, and the future is genuinely open.",
+     "Her worldview moves too: from Seeker, who leans toward thinking values are discovered rather than invented, to Maker, who leans toward thinking values are authored by people rather than found."
     ]
    },
    {
@@ -1569,11 +1561,11 @@
     "title": "Dolores, start to end",
     "items": [
      [
-      "Spiritual Communal Inherentist → Communal Creator",
+      "Spiritual Communal Seeker → Independent Maker",
       "Worldview"
      ],
      [
-      "Skeptical Determinist of the Current → Skeptical Indeterminist of the Soul",
+      "Causalist of the Soul → Indeterminist of the Self",
       "Free Will"
      ]
     ]
@@ -1586,7 +1578,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "Dolores Abernathy starts Westworld as a Determinist and ends it as an Indeterminist, at least on the Touchstone Atlas maps.\n\nWhere would you stand next to her? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #westworld #doloresabernathy #freewill #consciousness"
+  "caption": "Dolores Abernathy starts Westworld leaning toward a fixed future and ends it holding that the future is open, at least on the Touchstone Atlas maps.\n\nWhere would you stand next to her? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #westworld #doloresabernathy #freewill #consciousness"
  },
  {
   "id": "machiavellian-word",
@@ -1667,7 +1659,7 @@
     "title": "Tolkien is a…",
     "items": [
      [
-      "Transcendent Communal Inherentist",
+      "Transcendent Inherentist",
       "Worldview"
      ],
      [
@@ -1682,16 +1674,16 @@
     "title": "His characters too",
     "items": [
      [
-      "Spiritual Communitarian Seeker → Transcendent Seeker",
-      "Frodo · Worldview"
-     ],
-     [
       "Distributist",
       "Samwise · Economics"
      ],
      [
-      "Traditionalist Inherentist",
+      "Traditionalist Seeker",
       "Aragorn · Worldview"
+     ],
+     [
+      "Reconciled Agnostic of the Self",
+      "Gandalf · Free Will"
      ]
     ]
    },
@@ -1703,7 +1695,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "J.R.R. Tolkien (1892–1973) fought at the Somme, taught at Oxford for 34 years, and wrote The Hobbit and The Lord of the Rings. Frodo, Sam and Aragorn are on the map too.\n\nWhere would you stand next to them? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #tolkien #lordoftherings #thehobbit #middleearth"
+  "caption": "J.R.R. Tolkien (1892–1973) fought at the Somme, taught at Oxford for 34 years, and wrote The Hobbit and The Lord of the Rings. Sam, Aragorn and Gandalf are on the map too.\n\nWhere would you stand next to them? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #tolkien #lordoftherings #thehobbit #middleearth"
  },
  {
   "id": "samaritan-word",
@@ -1747,7 +1739,7 @@
     "title": "The One",
     "paras": [
      "A hacker who learns that reality is a simulation and that he may be the One, a savior. In the first film he is killed, comes back, and defeats Agent Smith.",
-     "Touchstone Atlas places him as a Probabilist: causes shape what he does and make some choices likelier, but they do not fix them in advance."
+     "Touchstone Atlas places him as an Indeterminist: not everything is fixed in advance, and the future is genuinely open."
     ]
    },
    {
@@ -1756,7 +1748,7 @@
     "title": "The agent",
     "paras": [
      "The agent who hunts Neo, captures him and interrogates him.",
-     "Touchstone Atlas places him as a Determinist, for whom everything is fixed in advance, and a Pessimist, for whom little or nothing makes life worth it."
+     "Touchstone Atlas places him as a Determinist, for whom everything is fixed in advance, and a Nihilist, for whom nothing has meaning or value in itself."
     ]
    },
    {
@@ -1765,11 +1757,11 @@
     "title": "Side by side",
     "items": [
      [
-      "Reconciled Probabilist of the Soul",
+      "Skeptical Indeterminist",
       "Neo · Free Will"
      ],
      [
-      "Skeptical Determinist of the Stream",
+      "Skeptical Determinist of the Current",
       "Smith · Free Will"
      ],
      [
@@ -1777,7 +1769,7 @@
       "Neo · Meaning"
      ],
      [
-      "Pessimist",
+      "Nihilist Quietist of Mortality",
       "Smith · Meaning"
      ]
     ]
@@ -1790,7 +1782,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "Neo vs Agent Smith: choice against inevitability. On Touchstone Atlas, one is a Probabilist and the other a Determinist.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #thematrix #neo #freewill #determinism"
+  "caption": "Neo vs Agent Smith: choice against inevitability. On Touchstone Atlas, one is an Indeterminist and the other a Determinist.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #thematrix #neo #freewill #determinism"
  },
  {
   "id": "affirmer-word",
@@ -1871,11 +1863,11 @@
     "title": "Kierkegaard is a…",
     "items": [
      [
-      "Transcendentalist Seeker",
+      "Transcendentalist Inherentist",
       "Worldview"
      ],
      [
-      "Assured Striver of Eternity",
+      "Assured Affirmer of Mortality",
       "Meaning"
      ],
      [
@@ -1956,11 +1948,11 @@
     "title": "Walter, start to end",
     "items": [
      [
-      "Materialist Communitarian Seeker → Egoist Creator",
+      "Materialist Individualist Seeker → Materialist Individualist Maker",
       "Worldview"
      ],
      [
-      "Loyal Guardian of Character → Machiavellian",
+      "Loyal Guardian → Loyal Utilitarian of Character",
       "Ethics"
      ]
     ]
@@ -1973,7 +1965,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "Walter White starts Breaking Bad as a chemistry teacher providing for his family and ends it as Heisenberg. On Touchstone Atlas he goes from Loyal Guardian to Machiavellian.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #breakingbad #walterwhite #heisenberg #ethics"
+  "caption": "Walter White starts Breaking Bad as a chemistry teacher providing for his family and ends it as Heisenberg. On Touchstone Atlas he goes from Loyal Guardian to Loyal Utilitarian.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #breakingbad #walterwhite #heisenberg #ethics"
  },
  {
   "id": "magnanimous-word",
@@ -2044,16 +2036,16 @@
     "title": "Also Effective Altruists",
     "items": [
      [
-      "John Stuart Mill",
+      "Mozi",
       "Ethics"
      ],
      [
-      "Spock",
-      "Ethics"
+      "Ozymandias",
+      "Watchmen · Ethics"
      ],
      [
-      "Daenerys Targaryen",
-      "Ethics, at the end of the show"
+      "Peter Singer",
+      "Ethics"
      ]
     ]
    },
@@ -2065,7 +2057,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "Thanos wiped out half of all life to save the rest. Touchstone Atlas files him under Effective Altruist, next to John Stuart Mill.\n\nIs that fair? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #thanos #marvel #effectivealtruism #ethics"
+  "caption": "Thanos wiped out half of all life to save the rest. Touchstone Atlas files him under Effective Altruist, next to Mozi and Ozymandias from Watchmen.\n\nIs that fair? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #thanos #marvel #effectivealtruism #ethics"
  },
  {
   "id": "egoist-word",
@@ -2123,7 +2115,7 @@
     "title": "Achilles, start to end",
     "items": [
      [
-      "Magnanimous → Even-handed Guardian of Virtue",
+      "Loyal Guardian of Character → Even-handed Guardian of Character",
       "Ethics"
      ],
      [
@@ -2192,7 +2184,7 @@
     "title": "By force",
     "paras": [
      "By the end of the show it places her as an Authoritarian Revolutionary: still remaking the world, but through a strong ruler free to act.",
-     "Her ethics end at Effective Altruist: outcomes decide, and everyone’s good counts the same."
+     "Her ethics end at Utilitarian: the right act is the one that does the most good, with everyone counted equally."
     ]
    },
    {
@@ -2201,11 +2193,11 @@
     "title": "Daenerys, start to end",
     "items": [
      [
-      "Spiritual Communal Seeker → Spiritual Individualist Creator",
+      "Spiritual Communal Interpreter → Spiritual Individualist Inherentist",
       "Worldview"
      ],
      [
-      "Cosmopolitan Consequentialist of Character → Effective Altruist",
+      "Cosmopolitan Consequentialist → Even-handed Utilitarian",
       "Ethics"
      ],
      [
@@ -2284,15 +2276,15 @@
   "caption": "Plato’s Ring of Gyges: if you could turn invisible and never be caught, would you still be just?\n\nWould you? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #plato #ringofgyges #justice #republic"
  },
  {
-  "id": "stoic-word",
+  "id": "hard-determinist-word",
   "layout": "word",
   "theme": "",
-  "kicker": "Word · Worldview",
-  "word": "Stoic",
+  "kicker": "Word · Free Will",
+  "word": "Hard Determinist",
   "pos": "noun",
-  "definition": "Someone who holds that only the physical world exists, yet meaning and value are real and found, not invented, and the good life is lived for the whole community.",
-  "called": "Stoicism: only bodies exist, the cosmos is ordered by reason, which is also its god, and every person is a citizen of one world-city.",
-  "caption": "Stoic: someone who holds that only the physical world exists, yet meaning and value are real and found, not invented, and the good life is lived for the whole community.\n\nAre you one? Take the Worldview test at touchstoneatlas.com, link in bio.\n\n#philosophy #stoicism #stoic #worldview"
+  "definition": "Someone who holds that everything is fixed in advance, and that this rules out free will and any deserved praise or blame.",
+  "called": "",
+  "caption": "Hard Determinist: someone who holds that everything is fixed in advance, and that this rules out free will and any deserved praise or blame.\n\nAre you one? Take the Free Will test at touchstoneatlas.com, link in bio.\n\n#philosophy #freewill #determinism #harddeterminism"
  },
  {
   "id": "machiavelli-quote",
@@ -2357,11 +2349,11 @@
     "title": "Nietzsche is a…",
     "items": [
      [
-      "Egoist Creator",
+      "Materialist Independent Creator",
       "Worldview"
      ],
      [
-      "Magnanimous",
+      "Devoted Utilitarian of Character",
       "Ethics"
      ],
      [
@@ -2369,7 +2361,7 @@
       "Meaning"
      ],
      [
-      "Incompatibilist Causalist of the Stream",
+      "Hard Determinist",
       "Free Will"
      ],
      [
@@ -2452,16 +2444,16 @@
     "title": "Chaos",
     "paras": [
      "A terrifyingly unpredictable criminal whose scheme is to bring chaos to Gotham City.",
-     "Touchstone Atlas places him as an Absurdist: nothing gives life its meaning, and you live fully anyway, in revolt."
+     "Touchstone Atlas places him as a Nihilist: nothing has meaning or value in itself."
     ]
    },
    {
     "type": "text",
     "kicker": "Batman",
-    "title": "Off limits",
+    "title": "Rules first",
     "paras": [
      "Bruce Wayne watched a gunman murder his parents and dedicated his life to fighting criminals.",
-     "Touchstone Atlas places him as an Absolutist: some acts are off limits whatever the consequences, even to prevent a disaster."
+     "Touchstone Atlas places him as a Guardian: rules hold firm, but a big enough disaster can override them."
     ]
    },
    {
@@ -2470,11 +2462,11 @@
     "title": "Side by side",
     "items": [
      [
-      "Even-handed Absolutist of Character",
+      "Even-handed Guardian",
       "Batman · Ethics"
      ],
      [
-      "Absurdist",
+      "Nihilist Striver of Finitude",
       "Joker · Meaning"
      ]
     ]
@@ -2487,7 +2479,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "Batman vs the Joker: on Touchstone Atlas, one is an Absolutist and the other an Absurdist.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #batman #joker #thedarkknight #ethics"
+  "caption": "Batman vs the Joker: on Touchstone Atlas, one is a Guardian and the other a Nihilist.\n\nWhose side are you on? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #batman #joker #thedarkknight #ethics"
  },
  {
   "id": "guardian-word",
@@ -2764,12 +2756,8 @@
     "title": "Diogenes is a…",
     "items": [
      [
-      "Naturalist Individualist Seeker",
+      "Naturalist Inherentist",
       "Worldview"
-     ],
-     [
-      "Samaritan",
-      "Ethics"
      ]
     ]
    },
@@ -2838,7 +2826,7 @@
     "title": "Descartes is a…",
     "items": [
      [
-      "Reconciled Indeterminist of the Soul",
+      "Reconciled Probabilist of the Soul",
       "Free Will"
      ],
      [
@@ -2956,7 +2944,7 @@
     "title": "Augustine is a…",
     "items": [
      [
-      "Transcendent Communal Inherentist",
+      "Traditionalist Inherentist",
       "Worldview"
      ],
      [
@@ -2964,7 +2952,7 @@
       "Religion"
      ],
      [
-      "Skeptical Probabilist of the Soul",
+      "Compatibilist Indeterminist of the Soul",
       "Free Will"
      ],
      [
@@ -3239,11 +3227,11 @@
     "title": "Side by side",
     "items": [
      [
-      "Loyal Consequentialist of Conduct → Even-handed Guardian of Virtue",
+      "Loyal Balancer → Even-handed Guardian of Virtue",
       "Valjean · Ethics"
      ],
      [
-      "Deontologist → Cosmopolitan Guardian of Conduct",
+      "Deontologist → Devoted Guardian of Character",
       "Javert · Ethics"
      ]
     ]
@@ -3336,7 +3324,7 @@
     "title": "Michael, start to end",
     "items": [
      [
-      "Even-handed Guardian of Character → Machiavellian",
+      "Even-handed Guardian → Machiavellian",
       "Ethics"
      ]
     ]
@@ -3636,11 +3624,11 @@
     "title": "Oedipus is a…",
     "items": [
      [
-      "Hopeful Quietist of Finitude",
+      "Pessimist",
       "Meaning"
      ],
      [
-      "Compatibilist",
+      "Hard Determinist",
       "Free Will"
      ]
     ]
