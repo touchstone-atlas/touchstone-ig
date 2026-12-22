@@ -384,7 +384,7 @@
       "Worldview"
      ],
      [
-      "Devoted Utilitarian of Character",
+      "Devoted Consequentialist of Character",
       "Ethics"
      ],
      [
@@ -396,8 +396,12 @@
       "Free Will"
      ],
      [
-      "Engaged Subjectivist of the New",
+      "Relativist",
       "Aesthetics"
+     ],
+     [
+      "Skeptic of Many Minds",
+      "Mind"
      ]
     ]
    },
@@ -418,9 +422,9 @@
   "kicker": "Word · Knowledge",
   "word": "Empiricist",
   "pos": "noun",
-  "definition": "Someone who holds that everything we know comes through the senses.",
+  "definition": "Someone who holds that knowledge comes mainly from the senses and from what we have lived through.",
   "called": "",
-  "caption": "Empiricist: someone who holds that everything we know comes through the senses.\n\nAre you one? Take the Knowledge test at touchstoneatlas.com, link in bio.\n\n#philosophy #empiricism #epistemology #knowledge"
+  "caption": "Empiricist: someone who holds that knowledge comes mainly from the senses and from what we have lived through.\n\nAre you one? Take the Knowledge test at touchstoneatlas.com, link in bio.\n\n#philosophy #empiricism #epistemology #knowledge"
  },
  {
   "id": "marcus-aurelius-quote",
@@ -502,7 +506,7 @@
       "Worldview"
      ],
      [
-      "Loyal Consequentialist of Virtue",
+      "Loyal Pragmatist of Virtue",
       "Ethics"
      ],
      [
@@ -510,12 +514,16 @@
       "Free Will"
      ],
      [
-      "Critic of the Craft",
+      "Engaged Critic of the Canon",
       "Aesthetics"
      ],
      [
       "Cautious Empiricist",
       "Knowledge"
+     ],
+     [
+      "Panpsychist",
+      "Mind"
      ]
     ]
    },
@@ -536,9 +544,9 @@
   "kicker": "Word · Applied Ethics",
   "word": "Self-Owner",
   "pos": "noun",
-  "definition": "Someone who holds that a person’s body is their own, so whatever they freely agree to that harms no one else is their call, even selling a kidney or sex.",
+  "definition": "Someone who holds that your body is yours, so whatever you freely agree to that harms no one else is your call, even selling a kidney or sex.",
   "called": "",
-  "caption": "Self-Owner: someone who holds that a person’s body is their own, so whatever they freely agree to that harms no one else is their call, even selling a kidney or sex.\n\nAre you one? Take the Applied Ethics test at touchstoneatlas.com, link in bio.\n\n#philosophy #ethics #appliedethics #autonomy"
+  "caption": "Self-Owner: someone who holds that your body is yours, so whatever you freely agree to that harms no one else is your call, even selling a kidney or sex.\n\nAre you one? Take the Applied Ethics test at touchstoneatlas.com, link in bio.\n\n#philosophy #ethics #appliedethics #autonomy"
  },
  {
   "id": "plato-quote",
@@ -624,15 +632,15 @@
       "Free Will"
      ],
      [
-      "Pure Critic of the New",
+      "Detached Critic of the Craft",
       "Aesthetics"
      ],
      [
-      "Inquirer of First-Hand Proof",
+      "Inquirer of Shared Knowledge",
       "Knowledge"
      ],
      [
-      "Moralist",
+      "Sanctity-of-Life Moralist of Humans Alone",
       "Applied Ethics"
      ]
     ]
@@ -728,9 +736,9 @@
   "kicker": "Word · Religion",
   "word": "Pluralist",
   "pos": "noun",
-  "definition": "Someone who holds that the great faiths are different paths to one ultimate reality.",
+  "definition": "Someone who holds that different faiths can each reach the truth, and often that they reach one ultimate reality.",
   "called": "",
-  "caption": "Pluralist: someone who holds that the great faiths are different paths to one ultimate reality.\n\nAre you one? Take the Religion test at touchstoneatlas.com, link in bio.\n\n#philosophy #religion #pluralism #faith"
+  "caption": "Pluralist: someone who holds that different faiths can each reach the truth, and often that they reach one ultimate reality.\n\nAre you one? Take the Religion test at touchstoneatlas.com, link in bio.\n\n#philosophy #religion #pluralism #faith"
  },
  {
   "id": "plato-cave-carousel",
@@ -790,7 +798,7 @@
       "Worldview"
      ],
      [
-      "Authoritarian Moderate of the Nation",
+      "Statist Moderate of the Nation",
       "Politics"
      ],
      [
@@ -802,7 +810,7 @@
       "Knowledge"
      ],
      [
-      "Quality-of-Life Moralist",
+      "Quality-of-Life Moralist of Humans Alone",
       "Applied Ethics"
      ]
     ]
@@ -830,9 +838,9 @@
   "kicker": "Word · Economics",
   "word": "Promethean",
   "pos": "noun",
-  "definition": "Someone who holds that growth is progress: build faster, invent more, and trust human ingenuity to beat any limit.",
+  "definition": "Someone who holds that growth is progress: build more, invent more, and let abundance solve problems.",
   "called": "Prometheanism, the political theorist John Dryzek’s name for unlimited faith in human ingenuity and growth; also called cornucopianism.",
-  "caption": "Promethean: someone who holds that growth is progress: build faster, invent more, and trust human ingenuity to beat any limit.\n\nAre you one? Take the Economics test at touchstoneatlas.com, link in bio.\n\n#philosophy #economics #progress #growth"
+  "caption": "Promethean: someone who holds that growth is progress: build more, invent more, and let abundance solve problems.\n\nAre you one? Take the Economics test at touchstoneatlas.com, link in bio.\n\n#philosophy #economics #progress #growth"
  },
  {
   "id": "rousseau-quote",
@@ -906,8 +914,12 @@
       "Free Will"
      ],
      [
-      "Detached Realist of the Craft",
+      "Pure Realist of the Craft",
       "Aesthetics"
+     ],
+     [
+      "Self-Owner of Fellow Creatures",
+      "Applied Ethics"
      ]
     ]
    },
@@ -994,7 +1006,7 @@
       "Hume · Knowledge"
      ],
      [
-      "Inquirer of First-Hand Proof",
+      "Inquirer of Shared Knowledge",
       "Kant · Knowledge"
      ]
     ]
@@ -1267,22 +1279,26 @@
    {
     "type": "list",
     "kicker": "On Touchstone Atlas",
-    "title": "Mill is a…",
+    "title": "Mill is an…",
     "items": [
      [
-      "Cosmopolitan Utilitarian of Character",
+      "Utilitarian",
       "Ethics"
      ],
      [
-      "Libertarian Progressive of Many Peoples",
+      "Progressive of the World",
       "Politics"
      ],
      [
-      "Freethinker",
+      "Social Steward of Free Trade",
+      "Economics"
+     ],
+     [
+      "Exacting Empiricist",
       "Knowledge"
      ],
      [
-      "Self-Owner",
+      "Quality-of-Life Self-Owner of All Who Feel",
       "Applied Ethics"
      ]
     ]
@@ -1318,17 +1334,6 @@
    }
   ],
   "caption": "John Stuart Mill in four books: On Liberty, Utilitarianism, The Subjection of Women and his Autobiography, one line from each.\n\nWhich line do you agree with? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #johnstuartmill #onliberty #utilitarianism #quotes"
- },
- {
-  "id": "fideist-word",
-  "layout": "word",
-  "theme": "",
-  "kicker": "Word · Knowledge",
-  "word": "Fideist",
-  "pos": "noun",
-  "definition": "Someone who holds that the most important truths are held by faith, not proved by evidence.",
-  "called": "",
-  "caption": "Fideist: someone who holds that the most important truths are held by faith, not proved by evidence.\n\nAre you one? Take the Knowledge test at touchstoneatlas.com, link in bio.\n\n#philosophy #faith #epistemology #religion"
  },
  {
   "id": "aristotle-on-plato-carousel",
@@ -1488,7 +1493,7 @@
       "Worldview"
      ],
      [
-      "Loyal Consequentialist of Conduct",
+      "Loyal Pragmatist of Conduct",
       "Ethics"
      ],
      [
@@ -1500,7 +1505,7 @@
       "Free Will"
      ],
      [
-      "Functional Skeptic",
+      "Computational Illusionist",
       "Mind"
      ]
     ]
@@ -1661,10 +1666,6 @@
      [
       "Transcendent Inherentist",
       "Worldview"
-     ],
-     [
-      "Classicist",
-      "Aesthetics"
      ]
     ]
    },
@@ -1674,7 +1675,7 @@
     "title": "His characters too",
     "items": [
      [
-      "Distributist",
+      "Social Steward",
       "Samwise · Economics"
      ],
      [
@@ -1869,14 +1870,6 @@
      [
       "Assured Affirmer of Mortality",
       "Meaning"
-     ],
-     [
-      "Pietist",
-      "Religion"
-     ],
-     [
-      "Fideist Inquirer of First-Hand Proof",
-      "Knowledge"
      ]
     ]
    },
@@ -1952,7 +1945,7 @@
       "Worldview"
      ],
      [
-      "Loyal Guardian → Loyal Utilitarian of Character",
+      "Loyal Guardian → Loyal Consequentialist of Character",
       "Ethics"
      ]
     ]
@@ -2197,11 +2190,11 @@
       "Worldview"
      ],
      [
-      "Cosmopolitan Consequentialist → Even-handed Utilitarian",
+      "Cosmopolitan Pragmatist → Utilitarian",
       "Ethics"
      ],
      [
-      "Revolutionary of the World → Authoritarian Revolutionary of Many Peoples",
+      "Statist Moderate → Authoritarian Revolutionary",
       "Politics"
      ]
     ]
@@ -2214,7 +2207,7 @@
     "link": "touchstoneatlas.com"
    }
   ],
-  "caption": "Daenerys Targaryen starts Game of Thrones as a Revolutionary of the World and ends it as an Authoritarian Revolutionary. All three of her titles on Touchstone Atlas change.\n\nWhere would you stand next to her? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #gameofthrones #daenerystargaryen #power #politics"
+  "caption": "Daenerys Targaryen starts Game of Thrones as a Statist Moderate and ends it as an Authoritarian Revolutionary. All three of her titles on Touchstone Atlas change.\n\nWhere would you stand next to her? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #gameofthrones #daenerystargaryen #power #politics"
  },
  {
   "id": "ring-of-gyges-carousel",
@@ -2353,7 +2346,7 @@
       "Worldview"
      ],
      [
-      "Devoted Utilitarian of Character",
+      "Devoted Consequentialist of Character",
       "Ethics"
      ],
      [
@@ -2365,8 +2358,12 @@
       "Free Will"
      ],
      [
-      "Engaged Subjectivist of the New",
+      "Relativist",
       "Aesthetics"
+     ],
+     [
+      "Skeptic of Many Minds",
+      "Mind"
      ]
     ]
    },
@@ -2558,15 +2555,15 @@
       "Ethics"
      ],
      [
-      "Engaged Realist of the Craft",
+      "Classicist",
       "Aesthetics"
      ],
      [
-      "Observer",
+      "Cautious Empiricist of Trusted Witness",
       "Knowledge"
      ],
      [
-      "Non-Computational Wonderer",
+      "Non-Computational Realist",
       "Mind"
      ]
     ]
@@ -2655,7 +2652,7 @@
       "Hobbes · Politics"
      ],
      [
-      "Statist Progressive of the Nation",
+      "Statist Traditionalist of the Nation",
       "Rousseau · Politics"
      ]
     ]
@@ -2830,7 +2827,7 @@
       "Free Will"
      ],
      [
-      "Freethinker",
+      "Rationalist of First-Hand Proof",
       "Knowledge"
      ],
      [
@@ -2948,7 +2945,7 @@
       "Worldview"
      ],
      [
-      "Orthodox Theist of the Fold",
+      "Exclusivist Theist of the Fold",
       "Religion"
      ],
      [
@@ -2956,8 +2953,8 @@
       "Free Will"
      ],
      [
-      "Fideist Rationalist of Shared Knowledge",
-      "Knowledge"
+      "Sanctity-of-Life Moralist of Humans Alone",
+      "Applied Ethics"
      ]
     ]
    },
@@ -3164,9 +3161,9 @@
   "kicker": "Word · Knowledge",
   "word": "Rationalist",
   "pos": "noun",
-  "definition": "Someone who holds that the deepest truths are known by reason, not learned from the senses.",
+  "definition": "Someone who holds that knowledge comes first from reason and from what the mind already holds, more than from the senses.",
   "called": "",
-  "caption": "Rationalist: someone who holds that the deepest truths are known by reason, not learned from the senses.\n\nAre you one? Take the Knowledge test at touchstoneatlas.com, link in bio.\n\n#philosophy #rationalism #epistemology #knowledge"
+  "caption": "Rationalist: someone who holds that knowledge comes first from reason and from what the mind already holds, more than from the senses.\n\nAre you one? Take the Knowledge test at touchstoneatlas.com, link in bio.\n\n#philosophy #rationalism #epistemology #knowledge"
  },
  {
   "id": "adam-smith-quote",
@@ -3349,15 +3346,15 @@
   "caption": "Michael Corleone starts The Godfather outside the family business and ends it as the don. On Touchstone Atlas he goes from Guardian to Machiavellian.\n\nWhere would you stand next to him? Take the tests at touchstoneatlas.com, link in bio.\n\n#philosophy #thegodfather #michaelcorleone #alpacino #ethics"
  },
  {
-  "id": "anarchist-word",
+  "id": "anti-statist-word",
   "layout": "word",
   "theme": "",
   "kicker": "Word · Politics",
-  "word": "Anarchist",
+  "word": "Anti-Statist",
   "pos": "noun",
-  "definition": "Someone who holds that no one has the right to rule over others, and that society should run without a state.",
+  "definition": "Someone who is hostile to state power over individuals and, at the far end, to the state itself.",
   "called": "",
-  "caption": "Anarchist: someone who holds that no one has the right to rule over others, and that society should run without a state.\n\nAre you one? Take the Politics test at touchstoneatlas.com, link in bio.\n\n#philosophy #anarchism #politics #politicalphilosophy"
+  "caption": "Anti-Statist: someone who is hostile to state power over individuals and, at the far end, to the state itself.\n\nAre you one? Take the Politics test at touchstoneatlas.com, link in bio.\n\n#philosophy #anarchism #libertarianism #politics #politicalphilosophy"
  },
  {
   "id": "ship-of-theseus-carousel",
@@ -3553,9 +3550,9 @@
   "kicker": "Word · Mind",
   "word": "Panpsychist",
   "pos": "noun",
-  "definition": "Someone who holds that experience is real and basic, found in some form throughout nature.",
+  "definition": "Someone who holds that experience is real and found far and wide in nature, perhaps down to its smallest parts.",
   "called": "",
-  "caption": "Panpsychist: someone who holds that experience is real and basic, found in some form throughout nature.\n\nAre you one? Take the Mind test at touchstoneatlas.com, link in bio.\n\n#philosophy #panpsychism #consciousness #philosophyofmind"
+  "caption": "Panpsychist: someone who holds that experience is real and found far and wide in nature, perhaps down to its smallest parts.\n\nAre you one? Take the Mind test at touchstoneatlas.com, link in bio.\n\n#philosophy #panpsychism #consciousness #philosophyofmind"
  },
  {
   "id": "bacon-quote",
