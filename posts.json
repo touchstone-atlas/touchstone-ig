@@ -656,6 +656,17 @@
   "caption": "Immanuel Kant (1724–1804) was born and died in Königsberg, became a professor there at 46, and published the Critique of Pure Reason in 1781.\n\nWhere would you stand next to him? Take the quizzes at touchstoneatlas.com, link in bio.\n\n#philosophy #kant #enlightenment #ethics #history"
  },
  {
+  "id": "absurdist-word-2",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Meaning",
+  "word": "Absurdist",
+  "pos": "noun",
+  "definition": "Someone who holds that nothing gives life its meaning, and lives fully anyway, in revolt.",
+  "called": "Camus’s absurdism.",
+  "caption": "Absurdist: someone who holds that nothing gives life its meaning, and lives fully anyway, in revolt.\n\nAre you one? Take the Meaning quiz at touchstoneatlas.com, link in bio.\n\n#philosophy #absurdism #camus #meaningoflife"
+ },
+ {
   "id": "nietzsche-quote",
   "layout": "quote",
   "theme": "",
@@ -667,6 +678,102 @@
    "text": "texts/beyond-good-and-evil.txt"
   },
   "caption": "“He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.” Friedrich Nietzsche, Beyond Good and Evil (1886).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #nietzsche #beyondgoodandevil #morality #quotes"
+ },
+ {
+  "id": "mill-carousel-2",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · 1806–1873",
+    "title": "John Stuart Mill",
+    "text": "English philosopher, economist and Member of Parliament."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in London, 1806",
+    "paras": [
+     "His father, James Mill, taught him at home. He started Greek at three and Latin by eight.",
+     "At twenty he went through what he later called a crisis in his mental history. A passage in Marmontel’s memoirs first moved him to tears and lightened it. Later he found in Wordsworth’s poems “a medicine for my state of mind.”"
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "Civil servant, then MP",
+    "paras": [
+     "Worked almost 35 years at the East India Company.",
+     "Elected MP for Westminster in 1865. In 1867 he moved to change “man” to “person” in the Reform Bill so women could vote. Parliament voted it down, 196 to 73."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "Works",
+    "title": "Known for",
+    "items": [
+     [
+      "A System of Logic",
+      "1843"
+     ],
+     [
+      "On Liberty",
+      "1859"
+     ],
+     [
+      "Utilitarianism",
+      "1861"
+     ],
+     [
+      "The Subjection of Women",
+      "1869"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Mill is a…",
+    "items": [
+     [
+      "Utilitarian",
+      "Ethics"
+     ],
+     [
+      "Progressive of the World",
+      "Politics"
+     ],
+     [
+      "Social Steward of Free Trade",
+      "Economics"
+     ],
+     [
+      "Exacting Empiricist",
+      "Knowledge"
+     ],
+     [
+      "Quality-of-Life Self-Owner of All Who Feel",
+      "Applied Ethics"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Mill?",
+    "text": "Take the quizzes and see who you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "checks": [
+   {
+    "quote": "a medicine for my state of mind",
+    "text": "texts/mill-autobiography.txt"
+   }
+  ],
+  "caption": "John Stuart Mill (1806–1873): On Liberty, Utilitarianism, and the 1867 motion in Parliament to let women vote.\n\nWhere would you stand next to him? Take the quizzes at touchstoneatlas.com, link in bio.\n\n#philosophy #johnstuartmill #onliberty #utilitarianism #ethics"
  },
  {
   "id": "illusionist-word",
@@ -706,6 +813,19 @@
   "caption": "“But all things excellent are as difficult as they are rare.” Baruch Spinoza, Ethics (1677).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #spinoza #ethics #excellence #quotes"
  },
  {
+  "id": "hume-quote-2",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Ethics",
+  "quote": "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.",
+  "author": "David Hume",
+  "source": "A Treatise of Human Nature, 1739",
+  "check": {
+   "text": "texts/hume-treatise.txt"
+  },
+  "caption": "“Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.” David Hume, A Treatise of Human Nature (1739).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #davidhume #reason #ethics #quotes"
+ },
+ {
   "id": "distributist-word",
   "layout": "word",
   "theme": "",
@@ -739,6 +859,17 @@
   "definition": "Someone who holds that different faiths can each reach the truth, and, for many, that it is one ultimate reality.",
   "called": "",
   "caption": "Pluralist: someone who holds that different faiths can each reach the truth, and, for many, that it is one ultimate reality.\n\nAre you one? Take the Religion quiz at touchstoneatlas.com, link in bio.\n\n#philosophy #religion #pluralism #faith"
+ },
+ {
+  "id": "compatibilist-word-2",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Free Will",
+  "word": "Compatibilist",
+  "pos": "noun",
+  "definition": "Someone who holds that everything may be fixed in advance, and that people can still act freely and deserve praise or blame.",
+  "called": "",
+  "caption": "Compatibilist: someone who holds that everything may be fixed in advance, and that people can still act freely and deserve praise or blame.\n\nAre you one? Take the Free Will quiz at touchstoneatlas.com, link in bio.\n\n#philosophy #freewill #determinism #compatibilism"
  },
  {
   "id": "plato-cave-carousel",
@@ -843,6 +974,70 @@
   "caption": "Promethean: someone who holds that growth is progress: build more, invent more, and let abundance solve problems.\n\nAre you one? Take the Economics quiz at touchstoneatlas.com, link in bio.\n\n#philosophy #economics #progress #growth"
  },
  {
+  "id": "marcus-aurelius-carousel-2",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · 121–180",
+    "title": "Marcus Aurelius",
+    "text": "Roman emperor from 161 to 180, and a Stoic philosopher."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Rome, 121",
+    "paras": [
+     "He was related to several of the most prominent families in Rome.",
+     "In 138 the emperor Hadrian chose Antoninus Pius as his successor and arranged for him to adopt two young men as his sons: Marcus and Lucius Verus."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "Emperor, 161–180",
+    "paras": [
+     "When Antoninus Pius died in 161, Marcus became emperor and shared power with Lucius Verus. It was the first time Rome had two emperors with equal powers.",
+     "Verus died in 169. Marcus spent years at war with Germanic tribes on the Danube frontier, and he died in 180."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Works",
+    "title": "The Meditations",
+    "paras": [
+     "He wrote the Meditations in Greek, as notes to himself. At least part of them was written during his last years of military campaigns.",
+     "Scholars generally agree that he wrote them for his own moral improvement. The title Meditations comes from a modern editor."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Marcus Aurelius is a…",
+    "items": [
+     [
+      "Traditionalist Inherentist",
+      "Worldview"
+     ],
+     [
+      "Assured Ponderer of Mortality",
+      "Meaning"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Marcus Aurelius?",
+    "text": "Take the quizzes and see who you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Marcus Aurelius (121–180) was a Roman emperor and a Stoic philosopher. He wrote the Meditations in Greek, as notes to himself, at least partly while at war.\n\nWhere would you stand next to him? Take the quizzes at touchstoneatlas.com, link in bio.\n\n#philosophy #marcusaurelius #stoicism #meditations #stoic"
+ },
+ {
   "id": "rousseau-quote",
   "layout": "quote",
   "theme": "",
@@ -945,6 +1140,17 @@
   "caption": "Iconoclast: someone who holds that beauty is in the eye of the beholder, and that art’s job is to break with the past.\n\nAre you one? Take the Aesthetics quiz at touchstoneatlas.com, link in bio.\n\n#philosophy #aesthetics #art #avantgarde"
  },
  {
+  "id": "moralist-word-2",
+  "layout": "word",
+  "theme": "",
+  "kicker": "Word · Applied Ethics",
+  "word": "Moralist",
+  "pos": "noun",
+  "definition": "Someone who holds that some things should not be allowed even when every adult involved freely agrees, whether because they are wrong in themselves or because they harm the people who choose them.",
+  "called": "legal moralism; strong paternalism; the dignity view.",
+  "caption": "Moralist: someone who holds that some things should not be allowed even when every adult involved freely agrees, whether because they are wrong in themselves or because they harm the people who choose them.\n\nAre you one? Take the Applied Ethics quiz at touchstoneatlas.com, link in bio.\n\n#philosophy #ethics #appliedethics #moralphilosophy"
+ },
+ {
   "id": "confucius-quote",
   "layout": "quote",
   "theme": "",
@@ -1036,6 +1242,84 @@
   "caption": "Kant credited David Hume with having “first interrupted my dogmatic slumber.” What Hume argued, and how Kant answered.\n\nWhose side are you on? Take the quizzes at touchstoneatlas.com, link in bio.\n\n#philosophy #kant #hume #causation #epistemology"
  },
  {
+  "id": "spinoza-carousel-2",
+  "layout": "carousel",
+  "theme": "",
+  "kicker": "Philosopher",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "Philosopher · 1632–1677",
+    "title": "Baruch Spinoza",
+    "text": "Dutch philosopher, one of the leading rationalists of the 17th century."
+   },
+   {
+    "type": "text",
+    "kicker": "Early life",
+    "title": "Born in Amsterdam, 1632",
+    "paras": [
+     "He grew up in Amsterdam’s Portuguese-Jewish community. His family had fled the Inquisition in Portugal.",
+     "In 1656, when he was 23, the community excommunicated him with the harshest writ of herem it ever issued. It was never withdrawn."
+    ]
+   },
+   {
+    "type": "text",
+    "kicker": "Life",
+    "title": "A lens grinder",
+    "paras": [
+     "He left Amsterdam and by 1661 was living in Rijnsburg, near Leiden, where he supported himself by grinding lenses. He later moved to Voorburg, just outside The Hague.",
+     "He turned down a chair of philosophy at Heidelberg because he did not think he would be free to teach as he wished. He died in The Hague in 1677, at 44."
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "Works",
+    "title": "Known for",
+    "items": [
+     [
+      "Theological-Political Treatise",
+      "1670, published anonymously"
+     ],
+     [
+      "Ethics",
+      "1677, after his death"
+     ],
+     [
+      "Political Treatise",
+      "unfinished, published after his death"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "kicker": "On Touchstone Atlas",
+    "title": "Spinoza is a…",
+    "items": [
+     [
+      "Hopeful Striver",
+      "Meaning"
+     ],
+     [
+      "Perennialist",
+      "Religion"
+     ],
+     [
+      "Skeptical Determinist of the Stream",
+      "Free Will"
+     ]
+    ]
+   },
+   {
+    "type": "close",
+    "kicker": "Where do you stand?",
+    "title": "Would you land next to Spinoza?",
+    "text": "Take the quizzes and see who you stand beside.",
+    "link": "touchstoneatlas.com"
+   }
+  ],
+  "caption": "Baruch Spinoza (1632–1677) was excommunicated by Amsterdam’s Jewish community at 23, made his living grinding lenses, and wrote the Ethics.\n\nWhere would you stand next to him? Take the quizzes at touchstoneatlas.com, link in bio.\n\n#philosophy #spinoza #rationalism #ethics #history"
+ },
+ {
   "id": "emerson-quote",
   "layout": "quote",
   "theme": "",
@@ -1110,6 +1394,19 @@
    }
   ],
   "caption": "Epicurus (341–270 BCE) taught in the garden of his house in Athens, and his school openly admitted women and even a slave.\n\nWhere would you stand next to him? Take the quizzes at touchstoneatlas.com, link in bio.\n\n#philosophy #epicurus #epicureanism #ancientgreece #history"
+ },
+ {
+  "id": "mill-quote-2",
+  "layout": "quote",
+  "theme": "",
+  "kicker": "Quote · Applied Ethics",
+  "quote": "Over himself, over his own body and mind, the individual is sovereign.",
+  "author": "John Stuart Mill",
+  "source": "On Liberty, 1859",
+  "check": {
+   "text": "texts/on-liberty.txt"
+  },
+  "caption": "“Over himself, over his own body and mind, the individual is sovereign.” John Stuart Mill, On Liberty (1859).\n\nDo you agree? See where you stand at touchstoneatlas.com, link in bio.\n\n#philosophy #johnstuartmill #onliberty #liberty #quotes"
  },
  {
   "id": "nihilist-word",
